@@ -7,9 +7,14 @@ An interactive AI-powered weather chatbot built with Flask, LangChain, Google Ge
 - **Smart Tool Routing:** Uses Gemini to dynamically invoke reverse-geocoding and live weather endpoints.
 - **Stateful Memory:** Persists chat conversations per session with SQLite checkpoints.
 
-## Setup Instructions
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-   cd <repo-name>
+## Project Structure
+```text
+weather-assistant/
+├── templates/
+│   └── chat.html
+├── .env.example
+├── .gitignore
+├── agent.py
+├── app.py
+├── README.md
+└── requirements.txt
