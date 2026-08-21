@@ -1,2 +1,15 @@
+# API-Keys & Umgebungsvariablen
 .env
+
+# Lokale SQLite-Datenbank
+checkpoints.db
+
+# Virtuelle Umgebung
+venv/
 .venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
