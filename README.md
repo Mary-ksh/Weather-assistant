@@ -69,7 +69,7 @@ Weather-assistant/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/Mary-ksh/Weather-assistant.git](https://github.com/Mary-ksh/Weather-assistant.git)
+git clone https://github.com/Mary-ksh/Weather-assistant.git
 cd Weather-assistant
 ```
 
@@ -102,4 +102,4 @@ Add your credentials inside `.env`:
 python app.py
 ```
 
-Open your browser and navigate to: `http://127.0.0.1:5000`
+Open your browser and navigate to: `[http://127.0.0.1:5000](http://127.0.0.1:5000)`
