@@ -46,10 +46,11 @@ User Message / GPS
 │  Web UI Chat │                   │ 1. get_location()      │
 │ (chat.html)  │                   │ 2. get_weather()       │
 └──────────────┘                   └────────────────────────┘
-
+```
 ---
 
 ## 📁 Project Structure
+```text
 Weather-assistant/
 ├── templates/
 │   └── chat.html           # Web UI layout and geolocation script
@@ -59,3 +60,5 @@ Weather-assistant/
 ├── app.py                  # Flask web server and session management
 ├── README.md               # Project documentation
 └── requirements.txt        # Python dependencies
+```
+
