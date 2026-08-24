@@ -14,7 +14,7 @@ An intelligent, location-aware weather assistant powered by **Flask**, **LangCha
 
 * **📍 Automatic Geolocation:** Detects GPS coordinates directly via the browser's Geolocation API.
 * **🧠 Dynamic Tool Calling:** Employs Gemini to decide when to call reverse-geocoding (OpenStreetMap Nominatim) and live weather data endpoints (OpenWeatherMap).
-* **💬 Stateful Conversation:** Implements persistent session checkpointing with SQLite via LangGraph.
+* **💬 Stateful Memory:** Persists chat conversations per session with SQLite checkpoints.
 * **🌡️ Smart Units:** Automatically formats temperature output (Celsius vs. Fahrenheit) based on country-specific conventions.
 
 ---
@@ -47,9 +47,11 @@ User Message / GPS
 │ (chat.html)  │                   │ 2. get_weather()       │
 └──────────────┘                   └────────────────────────┘
 ```
+
 ---
 
 ## 📁 Project Structure
+
 ```text
 Weather-assistant/
 ├── templates/
@@ -61,45 +63,49 @@ Weather-assistant/
 ├── README.md               # Project documentation
 └── requirements.txt        # Python dependencies
 ```
+
 ---
+
 ## ⚙️ Setup & Installation
-```text
-1. Clone the repository
-   git clone https://github.com/Mary-ksh/Weather-assistant.git
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/Mary-ksh/Weather-assistant.git](https://github.com/Mary-ksh/Weather-assistant.git)
 cd Weather-assistant
-2. Create and activate a virtual environment
-   python -m venv venv
-   macOS / Linux:
-   source venv/bin/activate
-   Windows:
-   venv\Scripts\activate
-3. Install dependencies
-   pip install -r requirements.txt
-4. Configure environment variables
-Create a .env file from the provided template:
-    cp .env.example .env
-Add your credentials inside .env:
-    OPENWEATHER_API_KEY=your_openweather_api_key
-    GOOGLE_API_KEY=your_google_gemini_api_key
-    FLASK_SECRET_KEY=your_random_flask_secret_key
-5. Run the application
-   python app.py
-Open your browser and navigate to:
-    http://127.0.0.1:5000
 ```
+
+### 2. Create and activate a virtual environment
+```bash
+python -m venv venv
+```
+
+* **macOS / Linux:** `source venv/bin/activate`
+* **Windows:** `venv\Scripts\activate`
+
+### 3. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure environment variables
+Create a `.env` file from the provided template:
+```bash
+cp .env.example .env
+```
+
+Add your credentials inside `.env`:
+* `OPENWEATHER_API_KEY`: your OpenWeatherMap API key
+* `GOOGLE_API_KEY`: your Google Gemini API key
+* `FLASK_SECRET_KEY`: your random Flask secret key
+
+### 5. Run the application
+```bash
+python app.py
+```
+
+Open your browser and navigate to: `http://127.0.0.1:5000`
+
 ---
-##📄 License
-```text
+
+## 📄 License
 This project is open-source and available under the MIT License.
-
-```
-
-
-   
-
-
-
-
-
-
-
