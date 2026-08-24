@@ -46,3 +46,13 @@ User Message / GPS
 │  Web UI Chat │                   │ 1. get_location()      │
 │ (chat.html)  │                   │ 2. get_weather()       │
 └──────────────┘                   └────────────────────────┘
+
+Weather-assistant/
+├── templates/
+│   └── chat.html           # Web UI layout and geolocation script
+├── .env.example            # Environment variable template
+├── .gitignore              # Ignored files (secrets, database, cache)
+├── agent.py                # AI agent definition, tools, and checkpointer
+├── app.py                  # Flask web server and session management
+├── README.md               # Project documentation
+└── requirements.txt        # Python dependencies
