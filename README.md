@@ -4,7 +4,6 @@
 ![Flask](https://img.shields.io/badge/Flask-3.0%2B-black?logo=flask)
 ![LangChain](https://img.shields.io/badge/LangChain-Framework-green)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-Flash-orange?logo=google)
-![License](https://img.shields.io/badge/License-MIT-purple)
 
 An intelligent, location-aware weather assistant powered by **Flask**, **LangChain**, and **Google Gemini**. The agent automatically detects user location coordinates, dynamically routes requests via custom tool calling, and maintains conversational context across sessions.
 
@@ -104,8 +103,3 @@ python app.py
 ```
 
 Open your browser and navigate to: `http://127.0.0.1:5000`
-
----
-
-## 📄 License
-This project is open-source and available under the MIT License.
