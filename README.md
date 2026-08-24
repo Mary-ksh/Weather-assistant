@@ -61,4 +61,45 @@ Weather-assistant/
 ├── README.md               # Project documentation
 └── requirements.txt        # Python dependencies
 ```
+---
+## ⚙️ Setup & Installation
+```text
+1. Clone the repository
+   git clone https://github.com/Mary-ksh/Weather-assistant.git
+cd Weather-assistant
+2. Create and activate a virtual environment
+   python -m venv venv
+   macOS / Linux:
+   source venv/bin/activate
+   Windows:
+   venv\Scripts\activate
+3. Install dependencies
+   pip install -r requirements.txt
+4. Configure environment variables
+Create a .env file from the provided template:
+    cp .env.example .env
+Add your credentials inside .env:
+    OPENWEATHER_API_KEY=your_openweather_api_key
+    GOOGLE_API_KEY=your_google_gemini_api_key
+    FLASK_SECRET_KEY=your_random_flask_secret_key
+5. Run the application
+   python app.py
+Open your browser and navigate to:
+    http://127.0.0.1:5000
+```
+---
+##📄 License
+```text
+This project is open-source and available under the MIT License.
+
+```
+
+
+   
+
+
+
+
+
+
 
