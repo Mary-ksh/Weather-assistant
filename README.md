@@ -47,7 +47,9 @@ User Message / GPS
 │ (chat.html)  │                   │ 2. get_weather()       │
 └──────────────┘                   └────────────────────────┘
 
-📁 Project Structure
+---
+
+## 📁 Project Structure
 Weather-assistant/
 ├── templates/
 │   └── chat.html           # Web UI layout and geolocation script
